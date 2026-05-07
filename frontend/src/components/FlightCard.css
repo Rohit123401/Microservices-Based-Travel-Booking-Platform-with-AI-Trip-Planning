@@ -1,0 +1,15 @@
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+.card button {
+  background: #ff6d38;
+  color: white;
+  border: none;
+  padding: 8px;
+}

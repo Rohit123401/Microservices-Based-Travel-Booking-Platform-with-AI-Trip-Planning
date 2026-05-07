@@ -1,0 +1,10 @@
+{
+  "name": "api-gateway",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^4.22.1",
+    "http-proxy-middleware": "^2.0.6",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.6.1"
+  }
+}

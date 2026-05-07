@@ -1,0 +1,12 @@
+.hero {
+  background: linear-gradient(90deg,#ff6d38,#ff9a3c);
+  color: white;
+  padding: 60px;
+  text-align: center;
+}
+.grid {
+  display: grid;
+  gap: 16px;
+  padding: 20px;
+  grid-template-columns: repeat(auto-fill, minmax(250px,1fr));
+}

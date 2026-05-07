@@ -1,0 +1,31 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background: linear-gradient(90deg,#ff6d38,#ff9a3c);
+  color: white;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+}
+
+.nav-links a {
+  margin-left: 20px;
+  color: white;
+  text-decoration: none;
+}
+
+.nav-links button {
+  margin-left: 20px;
+  padding: 6px 10px;
+  border: none;
+  background: white;
+  color: #ff6d38;
+  border-radius: 5px;
+}
+
+.user {
+  margin-left: 20px;
+}
